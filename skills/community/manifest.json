@@ -24,6 +24,14 @@
     "skills": 0
   },
   {
+    "repo": "Leonxlnx-taste-skill",
+    "skills": 1
+  },
+  {
+    "repo": "MengTo-Skills",
+    "skills": 177
+  },
+  {
     "repo": "OpenTalker-SadTalker",
     "skills": 0
   },
@@ -96,6 +104,10 @@
     "skills": 24
   },
   {
+    "repo": "huggingface-skills",
+    "skills": 26
+  },
+  {
     "repo": "ibelick-motion-primitives",
     "skills": 0
   },
@@ -130,6 +142,10 @@
   {
     "repo": "penpot-penpot",
     "skills": 24
+  },
+  {
+    "repo": "rehan-remade-universal-modder",
+    "skills": 36
   },
   {
     "repo": "shadcn-ui-ui",

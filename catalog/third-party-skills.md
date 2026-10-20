@@ -1,6 +1,6 @@
 # Third-party skill & tool repos
 
-39 source repos. Their skills (1,657 SKILL.md files, plus agents/commands) are **vendored** under `skills/community/<repo>/` — each with its source README and license file. The install commands below are for anyone who wants the full repo (tools, apps, build systems) beyond the skills.
+43 source repos. Their skills (1,897 SKILL.md files, plus agents/commands) are **vendored** under `skills/community/<repo>/` — each with its source README and license file. The install commands below are for anyone who wants the full repo (tools, apps, build systems) beyond the skills.
 
 > License notes: `Commons Clause` (canvas-ui) restricts commercial use. `AGPL-3.0` (OpenMontage) is copyleft — check obligations before integrating. tldraw's license has separate commercial terms.
 
@@ -13,12 +13,27 @@
 | [DavidHDev/canvas-ui](https://github.com/DavidHDev/canvas-ui) | Creative canvas components (React/Vue/Svelte) | MIT + Commons Clause | `git clone --depth 1 https://github.com/DavidHDev/canvas-ui && cd canvas-ui && npm run registry` |
 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | shadcn component registry + CLI | MIT | `git clone --depth 1 https://github.com/shadcn-ui/ui` (see repo for CLI setup) |
 | [21st-dev/magic-mcp](https://github.com/21st-dev/magic-mcp) | Search 10,000+ 21st.dev components or generate new ones via MCP | ISC | `git clone --depth 1 https://github.com/21st-dev/magic-mcp` (MCP server proxies the 21st.dev API — needs API key) |
+| [MengTo/Skills](https://github.com/MengTo/Skills) | DesignCode's collection: 177 skills across web design, UI, illustration, 3D, media, workflow (vendored without the 114MB of demo payloads — see repo for demos) | MIT | `git clone --depth 1 https://github.com/MengTo/Skills` |
+
+## Game development & modding
+
+| Repo | What it is | License | Install |
+|---|---|---|---|
+| [MengTo/Skills](https://github.com/MengTo/Skills) — `game-development/`, `game-combat/` | Game-dev and game-combat skills from the same collection (see Design & UI row) | MIT | `git clone --depth 1 https://github.com/MengTo/Skills` |
+| [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) | Game-modding agent skills: mod-any-game, port-a-mod, mashup-mods, game-recon, game-automation, asset-pipeline, publish-mod, reverse-engineering, share-field-notes, showcase-video. 12 skills mirrored for three agent types (.agents/.claude/skills) = 36 SKILL.md | MIT | `git clone --depth 1 https://github.com/rehan-remade/universal-modder` |
+
+## ML & AI platform skills
+
+| Repo | What it is | License | Install |
+|---|---|---|---|
+| [huggingface/skills](https://github.com/huggingface/skills) | Hugging Face's official agent skills: hf-cli, model hub tools, Spaces, inference providers, datasets, papers, training (e.g. train-sentence-transformers) — 26 skills | Apache-2.0 | `git clone --depth 1 https://github.com/huggingface/skills` |
 
 ## Agent design skills (critique, audit, taste)
 
 | Repo | What it is | License | Install |
 |---|---|---|---|
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Design critique/polish commands + rules that catch AI-looking UI | Apache-2.0 | `git clone --depth 1 https://github.com/pbakaus/impeccable && node cli/bin/cli.js --help` |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Design "taste" skill for frontend work: reference library + evals that push generated UI away from generic defaults (1 skill) | MIT | `git clone --depth 1 https://github.com/Leonxlnx/taste-skill` |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | Web-design guidelines (UI/a11y/UX audit), React best practices | Check repo | `git clone --depth 1 https://github.com/vercel-labs/agent-skills` |
 | [anthropics/skills](https://github.com/anthropics/skills) | Anthropic's official skill collection (incl. frontend-design) | Check repo | `git clone --depth 1 https://github.com/anthropics/skills` |
 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Stitch generate-design / code-to-design / taste-design | Apache-2.0 | `git clone --depth 1 https://github.com/google-labs-code/stitch-skills` |
@@ -58,3 +73,4 @@
 |---|---|---|
 | [CLI-Anything](https://github.com/HKUDS/CLI-Anything) (~53k stars, Apache-2.0) | 100+ CLI tools behind one hub (`cli-hub`) — including LibreOffice document conversion | `git clone --depth 1 https://github.com/HKUDS/CLI-Anything ~/.local/share/cli-anything && ~/.local/share/cli-anything/install.sh` (check repo for current installer) |
 | [REA](https://www.npmjs.com/package/rea-agents) | Record/replay browser scenarios with evidence IDs; `capture-browser-scenario` for light pages | `npm i -g rea-agents` |
+| [SkillScan](https://github.com/NMitchem/SkillScan) (MIT) | Pre-vendor security scanner for agent skills — scans skill files for injection payloads, embedded secrets, and over-broad permission/hook declarations before adoption (recommended gate for this pack's intake-sweeps workflow) | `git clone --depth 1 https://github.com/NMitchem/SkillScan` |

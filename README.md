@@ -1,6 +1,6 @@
 # Agent Skills Mega-Pack
 
-A battle-tested skill pack for AI agents: six original skills distilled from real agent operations, **1,657 community skills vendored from 39 repos**, design references, and working methodology. Point your agent at `skills/` and go.
+A battle-tested skill pack for AI agents: six original skills distilled from real agent operations, **1,897 community skills vendored from 43 repos**, design references, and working methodology. Point your agent at `skills/` and go.
 
 ## What's inside
 
@@ -16,7 +16,7 @@ skill-pack/
 │   ├── book-craft/            # nonfiction manuscript editing: developmental → proof
 │   ├── client-voice-copy/     # copy in the principal's voice, with voice-profile template
 │   ├── intake-sweeps/         # process batches of links/repos end to end, never "done at installed"
-│   └── community/             # 1,657 skills from 39 repos (ECC, OpenMontage, Claude Code skills,
+│   └── community/             # 1,897 skills from 43 repos (ECC, OpenMontage, Claude Code skills,
 │                              #   design systems, MCP bridges, video/avatar, SEO, Figma, Higgsfield…)
 └── catalog/
     ├── third-party-skills.md  # source repos, licenses, and what each contributed
@@ -37,7 +37,7 @@ skill-pack/
 
 ## How to use it
 
-**Just copy it.** Clone the repo and point your agent at `skills/` — the six original skills plus all 1,657 community skills are already here, no downloads needed. Each skill is one `SKILL.md` (some with `skill.yaml`, `references/`, or `bin/` helpers).
+**Just copy it.** Clone the repo and point your agent at `skills/` — the six original skills plus all 1,897 community skills are already here, no downloads needed. Each skill is one `SKILL.md` (some with `skill.yaml`, `references/`, or `bin/` helpers).
 
 ```bash
 git clone https://github.com/darek225/agent-skills-pack.git
