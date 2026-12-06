@@ -1,0 +1,4 @@
+name: roblox-networking
+title: roblox networking
+description: 'Use when adding, changing, or auditing RemoteEvents/RemoteFunctions: argument validation, rate limits, server authority, exploit prevention.'
+category: Game development

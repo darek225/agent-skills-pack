@@ -1,0 +1,4 @@
+name: roblox-luau-patterns
+title: Luau Patterns
+description: 'Use when writing or refactoring Roblox Luau modules, object lifecycles, signals, task scheduling, pcall, and cleanup.'
+category: Game development

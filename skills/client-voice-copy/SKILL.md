@@ -18,6 +18,24 @@ Draft public-facing copy in the principal's own words — through an interview m
 
 - Keep claims honest about what exists. If only one product is fully built and the rest are in development or proof of concept, the copy must say so.
 
+## Separate factual records from first-person claims
+
+- Write factual records in plain neutral language yourself. Dates, specs, numbers, and incidents do not need the principal's wording and do not need a voice.
+
+- Treat any first-person sentence that states a belief, a motive, a judgment, or a pitch as the principal's to write. Ship it only in their own words, with light clarity edits at most.
+
+- Leave a section waiting on the principal as an honest placeholder instead of filling it with polished prose. An empty section is a true record. A filled one in the wrong voice is not.
+
+- Watch for the tells of invented voice while you draft. Abstract essay phrasing, aphorism endings, and repeated stock phrases mean the wording came from you, not from them.
+
+## Audit existing pages before adding copy
+
+- Read the whole page before proposing edits, not just the section in front of you. Sort every section into factual record, the principal's own words, or first-person prose with no source in their words.
+
+- Report the third group as a ranked writing queue for the principal, worst first, with the exact section names. Change nothing live during the audit unless they approve the change.
+
+- Cut or replace popup and label copy the same way. Use words already on their pages word for word, or use a plain functional label with no voice at all.
+
 ## Propose before anything goes live
 
 - Show them the exact text you intend to use and apply it only on their approval. This covers headlines, bios, About sections, project entries, and hero copy.

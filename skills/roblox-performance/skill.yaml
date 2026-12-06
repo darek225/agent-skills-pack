@@ -1,0 +1,4 @@
+name: roblox-performance
+title: Roblox Performance
+description: 'Use when profiling or fixing Roblox performance: low FPS, lag, memory, network load, slow phones, hot paths.'
+category: Game development

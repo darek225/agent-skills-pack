@@ -1,0 +1,4 @@
+name: roblox-security
+title: Roblox Security
+description: 'Use when auditing or hardening Roblox code against exploits: authority, remotes, economy, purchases, and DataStore flows.'
+category: Game development

@@ -1,6 +1,6 @@
 # Third-party skill & tool repos
 
-43 source repos. Their skills (1,897 SKILL.md files, plus agents/commands) are **vendored** under `skills/community/<repo>/` — each with its source README and license file. The install commands below are for anyone who wants the full repo (tools, apps, build systems) beyond the skills.
+47 source repos. Their skills (1,993 SKILL.md files, plus agents/commands) are **vendored** under `skills/community/<repo>/` — each with its source README and license file. The install commands below are for anyone who wants the full repo (tools, apps, build systems) beyond the skills.
 
 > License notes: `Commons Clause` (canvas-ui) restricts commercial use. `AGPL-3.0` (OpenMontage) is copyleft — check obligations before integrating. tldraw's license has separate commercial terms.
 
@@ -21,6 +21,8 @@
 |---|---|---|---|
 | [MengTo/Skills](https://github.com/MengTo/Skills) — `game-development/`, `game-combat/` | Game-dev and game-combat skills from the same collection (see Design & UI row) | MIT | `git clone --depth 1 https://github.com/MengTo/Skills` |
 | [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) | Game-modding agent skills: mod-any-game, port-a-mod, mashup-mods, game-recon, game-automation, asset-pipeline, publish-mod, reverse-engineering, share-field-notes, showcase-video. 12 skills mirrored for three agent types (.agents/.claude/skills) = 36 SKILL.md | MIT | `git clone --depth 1 https://github.com/rehan-remade/universal-modder` |
+| [EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills) | Roblox development skills: testing, code review, game systems, teleport/matchmaking, text chat, data stores, UI, Open Cloud, characters/animation (23 skills) | MIT | `git clone --depth 1 https://github.com/EL4CTEO/roblox-skills` |
+| [TabooHarmony/roblox-brain](https://github.com/TabooHarmony/roblox-brain) | Roblox skill library organized as core / design / gameplay / tools: Luau, data, networking, security, animation/VFX, building, camera, debugging, publishing (23 skills) | MIT | `git clone --depth 1 https://github.com/TabooHarmony/roblox-brain` |
 
 ## ML & AI platform skills
 
@@ -43,13 +45,13 @@
 
 | Repo | What it is | License | Install |
 |---|---|---|---|
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | Agent harness performance optimization: 1,062 skills, 71 agents, 97 commands | MIT | `git clone --depth 1 https://github.com/affaan-m/ECC` (installer writes to ~/.claude — review first) |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | Agent harness performance optimization: 1,089 skills, 71 agents, 97 commands | MIT | `git clone --depth 1 https://github.com/affaan-m/ECC` (installer writes to ~/.claude — review first) |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | Practical Claude Code skills from a real `.agents` directory | MIT | `git clone --depth 1 https://github.com/mattpocock/skills` (installer writes to ~/.claude — review first) |
 | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | Coding rules derived from Karpathy's model-failure observations | Check repo | `git clone --depth 1 https://github.com/multica-ai/andrej-karpathy-skills` |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Memory plugin: captures tool-use observations, generates session summaries | Apache-2.0 | `git clone --depth 1 https://github.com/thedotmack/claude-mem` (full install needs interactive browser sign-in) |
 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | Universal SEO skill: 26 sub-skills + 19 sub-agents | MIT | `git clone --depth 1 https://github.com/AgriciDaniel/claude-seo` |
 | [browserbase/skills](https://github.com/browserbase/skills) | Browserbase's official agent skills for web access | Check repo | `git clone --depth 1 https://github.com/browserbase/skills` |
-| [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) | Media toolkit: 138 tools, 139 skills | AGPL-3.0 | `git clone --depth 1 https://github.com/calesthio/OpenMontage && make setup` |
+| [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) | Media toolkit: 138 tools, 141 skills | AGPL-3.0 | `git clone --depth 1 https://github.com/calesthio/OpenMontage && make setup` |
 
 ## Design-platform bridges (MCP)
 
@@ -57,7 +59,7 @@
 |---|---|---|---|
 | [excalidraw/excalidraw-mcp](https://github.com/excalidraw/excalidraw-mcp) | Agent streams hand-drawn diagrams, editable fullscreen | Check repo | `git clone --depth 1 https://github.com/excalidraw/excalidraw-mcp && npm run build` |
 | [tldraw/tldraw](https://github.com/tldraw/tldraw) | Canvas SDK + agent starter kit that reads/edits the canvas | tldraw license (commercial terms) | `git clone --depth 1 https://github.com/tldraw/tldraw` |
-| [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) | Official Figma MCP companion skills (30 skills) | Check repo | `git clone --depth 1 https://github.com/figma/mcp-server-guide` |
+| [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) | Official Figma MCP companion skills (38 skills) | Check repo | `git clone --depth 1 https://github.com/figma/mcp-server-guide` |
 
 ## Video generation
 
@@ -66,6 +68,13 @@
 | [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) | Higgsfield video-generation agent skills | MIT | `git clone --depth 1 https://github.com/higgsfield-ai/skills` |
 | [AKCodez/higgsfield-claude-skills](https://github.com/AKCodez/higgsfield-claude-skills) | Additional Higgsfield Claude skills | Check repo | `git clone --depth 1 https://github.com/AKCodez/higgsfield-claude-skills` |
 | [higgsfield-ai/cli](https://github.com/higgsfield-ai/cli) | Higgsfield CLI binary (browser OAuth login) | MIT | `git clone --depth 1 https://github.com/higgsfield-ai/cli` (API use needs interactive auth) |
+
+## Security
+
+| Repo | What it is | License | Install |
+|---|---|---|---|
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Coding-agent security-audit skill: orchestrates isolated agents through reconnaissance, coverage-led hunting, candidate validation, and structured reporting (1 skill with extensive references) | MIT | `git clone --depth 1 https://github.com/cloudflare/security-audit-skill` |
+| [jmanico/grim-prompter](https://github.com/jmanico/grim-prompter) | AppSec prompt library by Jim Manico: threat-modeling skill plus methods, runbooks, and reference material for security work | MIT | `git clone --depth 1 https://github.com/jmanico/grim-prompter` |
 
 ## Also useful (tools, not repos)
 

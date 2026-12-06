@@ -1,0 +1,4 @@
+name: roblox-luau-core
+title: Luau Core Language
+description: 'Use when writing, editing, or debugging any Luau: tables, control flow, string patterns, scope, closures, and errors ported from JS/Python.'
+category: Game development

@@ -1,0 +1,4 @@
+name: detached-jobs
+title: Detached background jobs
+description: Launch long-running detached jobs so completion or death is always delivered, with a checkpoint file, a tracked route, and a stale check that fires before silence can pass as running.
+category: Work and knowledge

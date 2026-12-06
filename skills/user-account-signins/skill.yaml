@@ -1,0 +1,4 @@
+name: user-account-signins
+title: User account sign-ins
+description: Sign in to the user's own personal or business accounts without submitting a credential saved for a different account, by checking the sign-in registry and confirming the target account before any submission.
+category: Privacy

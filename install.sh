@@ -6,7 +6,7 @@
 #
 #   target-dir   where to install skills/  (default: ~/.agents/skills)
 #
-# Copies the 6 original skills plus all 1,657 vendored community skills.
+# Copies the 43 original skills plus all 1,993 vendored community skills.
 # Idempotent: re-running skips skills that are already installed.
 # No curl|bash anywhere in this script.
 set -euo pipefail

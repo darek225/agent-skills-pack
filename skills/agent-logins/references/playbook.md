@@ -42,5 +42,10 @@ Mailbox claim itself needs the human tap; plan for it instead of discovering it 
 - **Generic signup walls** (defense-side literature, OWASP/industry): per-IP+per-account+per-fingerprint velocity limits, disposable-domain checks, cloud-IP scoring, progressive friction. Translation: come from a stable identity (same mailbox domain, same profile), at human cadence, once — not repeatedly.
 - **"The account is the asset"** (practitioner maxim): per-thread locks, natural delays, rate limits — the win condition is never getting flagged, not getting through fastest.
 
-## 6. Phone OTP
+## 6. Mailbox API quirks (rung 2 dependency)
+- A mailbox API may reject default HTTP-client user agents at the CDN layer (e.g. mails.dev returns 403 "error code: 1010" to a python-urllib default User-Agent). Set a browser User-Agent and reads work fine.
+- Responses truncate often (incomplete reads with invalid partial JSON) — retry until the body parses as complete JSON.
+- NEVER resolve an email tracking link server-side for confirmation flows — following the redirect chain into the confirmation endpoint burns the single-use token. Extract the raw confirmation URL from the email and hand it to the browser untouched.
+
+## 7. Phone OTP
 Only with the user's explicit authorization for that task. The number stays in local secure config only; it is passed solely into the current verification field and never printed, logged, or added to memory/chat. No number reachable → park as a human blocker with the exact prompt quoted. Never substitute rented/virtual numbers.

@@ -1,0 +1,4 @@
+name: roblox-tooling
+title: roblox tooling
+description: 'Use when setting up or fixing Roblox tooling: Rojo, Wally, pesde, Selene, StyLua, Lune, Rokit, luau-lsp, tests, or CI/CD.'
+category: Game development

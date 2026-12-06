@@ -1,0 +1,4 @@
+name: roblox-analytics
+title: Roblox Analytics Reference
+description: 'Use when adding, changing, or auditing Roblox analytics: AnalyticsService events, economy, funnels, onboarding traces, rate limits.'
+category: Game development

@@ -1,0 +1,4 @@
+name: visual-look-grading
+title: Visual look grading and in-situ verification
+description: Grade visual and 3D work by reading the rendered or in-engine result itself before relaying any pass, keeping numeric and mechanism checks separate from the look verdict.
+category: Creation

@@ -1,0 +1,4 @@
+name: roblox-camera
+title: Roblox Camera
+description: 'Use when scripting or fixing Roblox camera behavior: CFrame placement, screen raycasts, first/third-person, shoulder views, cutscenes.'
+category: Game development

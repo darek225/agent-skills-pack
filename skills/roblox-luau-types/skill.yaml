@@ -1,0 +1,4 @@
+name: roblox-luau-types
+title: Luau Type System
+description: 'Use when adding or fixing Luau type annotations: generics, unions, narrowing, strict mode, sealed tables, module type exports, typed metatables.'
+category: Game development

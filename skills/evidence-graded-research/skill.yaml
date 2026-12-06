@@ -1,0 +1,4 @@
+name: evidence-graded-research
+title: Evidence-graded research builds
+description: Build research queues where every entry carries a source citation and identifiers are never invented, with a disk-verified self-check before any downstream consumer runs.
+category: Work and knowledge

@@ -1,0 +1,4 @@
+name: service-quote-grounding
+title: Ground service quotes in verified capability
+description: Build customer-facing service quotes and proposals only from the crew, equipment, and capacity verified on record, with a check of the final draft against that record before delivery.
+category: Business

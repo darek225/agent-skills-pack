@@ -1,0 +1,4 @@
+name: roblox-data
+title: roblox data persistence
+description: 'Use when writing, changing, debugging, or auditing Roblox player saves: DataStore, ProfileStore, session locks, schemas, migrations.'
+category: Game development

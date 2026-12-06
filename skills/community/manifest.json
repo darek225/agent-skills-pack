@@ -9,7 +9,7 @@
   },
   {
     "repo": "AgriciDaniel-claude-seo",
-    "skills": 35
+    "skills": 40
   },
   {
     "repo": "DavidHDev-canvas-ui",
@@ -49,7 +49,7 @@
   },
   {
     "repo": "affaan-m-ECC",
-    "skills": 1062
+    "skills": 1089
   },
   {
     "repo": "antgroup-echomimic",
@@ -65,15 +65,19 @@
   },
   {
     "repo": "browserbase-skills",
-    "skills": 54
+    "skills": 55
   },
   {
     "repo": "calesthio-OpenMontage",
-    "skills": 139
+    "skills": 141
   },
   {
     "repo": "debpalash-VoiceStudio",
     "skills": 6
+  },
+  {
+    "repo": "el4cteo-roblox-skills",
+    "skills": 23
   },
   {
     "repo": "excalidraw-excalidraw-mcp",
@@ -81,7 +85,7 @@
   },
   {
     "repo": "figma-mcp-server-guide",
-    "skills": 30
+    "skills": 38
   },
   {
     "repo": "fudan-generative-vision-hallo",
@@ -101,7 +105,7 @@
   },
   {
     "repo": "higgsfield-ai-skills",
-    "skills": 24
+    "skills": 25
   },
   {
     "repo": "huggingface-skills",
@@ -112,12 +116,16 @@
     "skills": 0
   },
   {
+    "repo": "jmanico-grim-prompter",
+    "skills": 1
+  },
+  {
     "repo": "lipku-LiveTalking",
     "skills": 0
   },
   {
     "repo": "mattpocock-skills",
-    "skills": 38
+    "skills": 40
   },
   {
     "repo": "multica-ai-andrej-karpathy-skills",
@@ -148,6 +156,14 @@
     "skills": 36
   },
   {
+    "repo": "roblox-brain",
+    "skills": 23
+  },
+  {
+    "repo": "security-audit-skill",
+    "skills": 1
+  },
+  {
     "repo": "shadcn-ui-ui",
     "skills": 2
   },
@@ -165,7 +181,7 @@
   },
   {
     "repo": "triggerdotdev-trigger.dev",
-    "skills": 15
+    "skills": 17
   },
   {
     "repo": "vercel-labs-agent-skills",

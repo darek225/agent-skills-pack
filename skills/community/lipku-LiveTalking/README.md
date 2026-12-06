@@ -33,8 +33,16 @@
 
 <table>
 <tr>
-<td width="180"><a href="https://www.packyapi.ai/register?aff=4gqz"><img src="assets/partner/packycode.png" alt="PackyCode" width="150"></a></td>
-<td>PackyCode 是一家稳定、高效的 API 中转服务商，一句话接入主流大模型。新用户首充立享折扣 + $1免费体验额度，多分组折扣低至 2 折起，提供专属Codex/Claude Code高速通道，点此<a href="https://www.packyapi.ai/register?aff=4gqz">链接</a>注册</td>
+<td width="180"><a href="https://www.deepsiderapi.com/?utm_source=LiveTalking"><img src="assets/partner/deepsider.png" alt="DeepSider" width="150"></a></td>
+<td>DeepSider API｜一站式接入GPT、Claude、Gemini、DeepSeek等主流大模型API，以及Seedance全系列、MiniMax-H3等视频模型，助力图片与视频创作。大厂官方渠道，非号池、非逆向；价格低至官方定价2.9折，用量实时可查，响应迅速。点此<a href="https://www.deepsiderapi.com/?utm_source=LiveTalking">链接</a>注册</td>
+</tr>
+<tr>
+<td width="180"><a href="https://www.infistar.cc/register?aff=Y3CSZYCQ&ref_source=link"><img src="assets/partner/Infistar.png" alt="Infistar 无限星河AI" width="150"></a></td>
+<td>Infistar 无限星河AI 是面向开发者的多模型统一 API 平台，一个 Key 接入 Claude、GPT、Gemini、Grok、DeepSeek 等 200+ 官方纯血模型，低至官方 0.1 折（省 99%），上千线路自动切换。点此<a href="https://www.infistar.cc/register?aff=Y3CSZYCQ&ref_source=link">链接</a>注册直接送 ¥5</td>
+</tr>
+<tr>
+<td width="180"><a href="https://go.apimart.ai/tw-livetalking"><img src="assets/partner/apimart.png" alt="APIMart" width="150"></a></td>
+<td>APIMart 是专注 AI 图片/视频生成的低价 API 平台，GPT-Image-2 低至 $0.006/张，1 美元可出图 160+ 张。图片、视频一套异步 API 通吃，提交任务拿 ID、回调取结果，跑批万张不超时、换模型不改代码。按量付费、无月费，点此<a href="https://go.apimart.ai/tw-livetalking">链接</a>注册</td>
 </tr>
 </table>
 
@@ -122,7 +130,7 @@ python app.py --transport webrtc --model wav2lip --avatar_id wav2lip256_avatar1
 |------|------|
 | 浏览器 | 打开 `http://serverip:8010/index.html`，点击"开始连接"播放数字人视频，在文本框输入文字提交即可 |
 | API 调用 | 参考 [API 文档](docs/api.md) 通过 HTTP 接口驱动 |
-| 桌面客户端 | 下载地址: <https://pan.quark.cn/s/d7192d8ac19b> |
+| 语音对话客户端 | 下载地址: <https://github.com/lipku/LiveChat/releases> |
 
 ### 2.4 Web 页面
 
@@ -162,7 +170,7 @@ python app.py --transport webrtc --model wav2lip --avatar_id wav2lip256_avatar1
 - 每个连接分配唯一 `sessionid`，支持多用户并发
 
 **逻辑层**
-- **LLM 引擎**: 对接 Qwen 等大模型生成对话回复（也可通过[OrcaRouter](https://www.orcarouter.ai/ref/ref_ecb2e41965cb84fbc26d) 等 OpenAI 兼容网关接入，`--llm_provider orcarouter`）
+- **LLM 引擎**: 对接 Qwen 等大模型生成对话回复 
 - **TTS 引擎**: 模块化设计，支持 EdgeTTS、GPT-SoVITS、CosyVoice、腾讯云等多种方案
 - **特征提取**: 同步提取音频的声学特征（如 Mel 频谱），用于口型推理
 
@@ -256,9 +264,8 @@ python app.py --transport webrtc --model wav2lip --avatar_id wav2lip256_avatar1
 |------|------|
 | 知识星球 | <https://t.zsxq.com/7NMyO> |
 | 微信 | wxwubug (加群请备注) |
+| X | <https://x.com/livetalking_ai> |
 | Telegram | <https://t.me/livetalking> |
-| Discord | <https://discord.gg/n5jSPCT3Uf> |
-| Email | lipku@foxmail.com |
-| 微信公众号 | 数字人技术 |
+
 
 <img src="./assets/qrcode-wechat.jpg" align="middle" />

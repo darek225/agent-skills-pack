@@ -1,0 +1,4 @@
+name: roblox-architecture
+title: Roblox Architecture
+description: 'Use when adding, moving, refactoring, or reviewing Roblox feature ownership, code layout, dependencies, startup, or client-server boundaries.'
+category: Game development

@@ -1,0 +1,4 @@
+name: gated-modeling
+title: Gated modeling protocol
+description: Build game models in gated phases (blockout, forms, validate, finish) where each phase ends in fixed-view renders scored against the reference, with silhouette IoU gates and a script-checked validation pass before delivery.
+category: Creation

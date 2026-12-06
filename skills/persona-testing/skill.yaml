@@ -1,0 +1,4 @@
+name: persona-testing
+title: Blank-slate persona testing
+description: Test a user-facing app as fresh blank-slate personas with divergent intents, verifying every defect and fix claim against executed live evidence and marking tooling-blocked checks not proven, before reporting results.
+category: Work and knowledge
